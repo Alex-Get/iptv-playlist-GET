@@ -1,0 +1,82 @@
+#EXTINF:-1,Qazaqstan
+#EXTGRP:Казахстанские
+https://qazaqstantv-stream.qazcdn.com/international/international/playlist.m3u8
+
+#EXTINF:-1,QazSport
+#EXTGRP:Казахстанские
+https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv/tracks-v3a1/mono.ts.m3u8
+
+
+
+#EXTINF:-1,24kz
+#EXTGRP:Казахстанские
+https://24kz-srt.cdnvideo.ru/24kzsrt/24kzsrt/tracks-v1a1/mono.m3u8?hls_proxy_host=64327fc74749ac9a01b411275c9691bd
+
+#EXTINF:-1,Хабар
+#EXTGRP:Казахстанские
+https://livekhabar-srt.cdnvideo.ru/khabarsrt/khabarsrt/tracks-v1a1/mono.m3u8?hls_proxy_host=b32dbc4e55990d7d249717b9d164762a
+
+#EXTINF:-1,КТК
+#EXTGRP:Казахстанские
+https://wz-kt.ktk.kz/ktklive/smil:ktk-live.smil/chunklist_w1963432573_b3128000_slrus.m3u8
+
+#EXTINF:-1,Новое телевидение
+#EXTGRP:Казахстанские
+http://serv25.vintera.tv:8081/novoetv/nov_tv/playlist.m3u8
+
+#EXTINF:-1,7 канал
+#EXTGRP:Казахстанские
+https://stream.tv7.kz/hls/stream.m3u8
+
+#EXTINF:-1,Ел арна
+#EXTGRP:Казахстанские
+https://elarna-live.cdnvideo.ru/elarna-srt/elarna-srt/tracks-v1a1/mono.m3u8?hls_proxy_host=055e7aaab8a63a72cbfe673179ee3bcd
+
+#EXTINF:-1,Балапан ТВ
+#EXTGRP:Казахстанские
+https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
+
+#EXTINF:-1, Кино ТВ
+#EXTGRP:Кино
+http://vod.tuva.ru/kinotv/index.m3u8
+
+#EXTINF:-1,Первый канал 
+#EXTGRP:Российские
+https://1tv-live-gcore.servicecdn.ru/dash-live2/streams/1tv-dvr/1tvdash.mpd?e=1737450371
+
+#EXTINF:-1,МИР
+#EXTGRP:Российские
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
+
+#EXTINF:-1, Звезда
+#EXTGRP:Российские
+https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
+
+#EXTINF:-1, НТВ
+#EXTGRP:Российские
+http://cdn.ntv.ru/ntv0_hd/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1, Вместе-РФ
+#EXTGRP:Российские
+https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8
+
+#EXTINF:-1,Мир 24
+#EXTGRP:Новости
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
+
+#EXTINF:-1,Россия 24
+#EXTGRP:Новости
+https://vgtrkregion-reg.cdnvideo.ru/vgtrk/tambov/russia24-sd/index.m3u8
+
+#EXTINF:-1,IZ
+#EXTGRP:Новости
+https://igi-hls.cdnvideo.ru/igi/igi_tcode/tracks-v3a1/mono.m3u8?hls_proxy_host=0f06e78a2b610ec0472d020131d7a3dc
+
+#EXTINF:-1, 360
+#EXTGRP:Новости
+https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/2.m3u8
+
+#EXTINF:-1, UTV
+#EXTGRP:Новости
+http://92.50.128.180/utv/1358/index.m3u8
+
